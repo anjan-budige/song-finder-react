@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://jiosaavn-api-sigma-rouge.vercel.app/api";
+const API_BASE_URL = "https://music-api-alpha-woad.vercel.app";
 const TRENDING_API_URL = "https://music-api-alpha-woad.vercel.app/modules?songs";
 
 // Helper to decode HTML entities that might be in song names
